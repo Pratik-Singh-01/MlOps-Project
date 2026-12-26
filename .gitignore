@@ -21,3 +21,7 @@ htmlcov/
 Thumbs.db
 *.csv
 data/*.csv
+
+# local notes
+IMPLEMENTATION_PROMPT.md
+INTERVIEW_PREP_GUIDE.md
